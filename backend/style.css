@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+
+    background-image: url("images\farm.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+/* White readable box */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    padding: 20px;
+    max-width: 420px;
+    margin: auto;
+    margin-top: 80px;
+}
+
+/* Buttons */
+.btn-agri {
+    background: #2E7D32;
+    color: white;
+    border: none;
+    padding: 10px;
+}
